@@ -4,7 +4,7 @@ import pandas as pd
 import splinecalib as splc
 from sklearn.metrics import roc_auc_score, log_loss
 
-data_path = op.join(splc.__path__[0], 'tests/data_for_tests')
+data_path = op.join(op.dirname(op.abspath(__file__)), 'data_for_tests')
 
 
 def test_identity_calibration():

@@ -6,7 +6,7 @@ import scipy as sp
 import random
 import warnings
 from scipy.stats import binom
-from loss_fun_c import pen_ll_fun, pen_ll_fun_grad
+from .loss_fun_c import pen_ll_fun, pen_ll_fun_grad
 
 def _natural_cubic_spline_basis_expansion(xpts, knots):
     """Does the natural cubis spline bases for a set of points and knots"""
