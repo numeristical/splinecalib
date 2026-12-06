@@ -1,0 +1,2 @@
+include splinecalib/*.pyx
+exclude splinecalib/*.c
